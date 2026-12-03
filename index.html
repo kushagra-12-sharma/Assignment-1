@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<!--
+  Section Name : B.Tech AIML - Sec F
+  Project Name : Web Dev I - Lab Assignment 1 - Personal Portfolio Website
+  Page Name    : index.html
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Kushagra Sharma, B.Tech AIML student.">
+  <title>Kushagra Sharma | Personal Portfolio</title>
+</head>
+<body>
+
+  <!-- Accessibility: skip link for keyboard and screen-reader users -->
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Kushagra Sharma</h1>
+    <p>B.Tech AIML Student | Aspiring Developer</p>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section id="hero">
+      <h2>Hi, I'm Kushagra Sharma</h2>
+      <p>
+        Welcome to my personal portfolio! I am a first-year B.Tech student in
+        Artificial Intelligence and Machine Learning. I enjoy learning how the
+        web works and building small projects that turn ideas into working code.
+      </p>
+      <p><a href="#projects">View my projects</a></p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <figure>
+        <img src="images/profile.png" alt="Profile photo of Kushagra Sharma" width="200" height="200">
+        <figcaption>Kushagra Sharma</figcaption>
+      </figure>
+      <p>
+        I am a B.Tech AIML (Section F) student who is just starting a journey in
+        software development. Right now I am learning HTML, CSS, Linux, shell
+        scripting and working with APIs, and I use GitHub to keep my work organised.
+        My goal is to build a strong foundation in programming and grow into
+        a developer who can create useful, accessible and well-structured applications.
+      </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article>
+        <h3>Developer Portfolio</h3>
+        <p>A GitHub repository that brings together my Linux tasks, shell scripts, API work and resume.</p>
+        <p><a href="https://github.com/kushagra-12-sharma" target="_blank" rel="noopener noreferrer">View my GitHub profile</a></p>
+      </article>
+
+      <article>
+        <h3>LU Decomposition Presentation</h3>
+        <p>A group Mathematics presentation explaining LU Decomposition (Doolittle method) with solved examples.</p>
+      </article>
+
+      <article>
+        <h3>Personal Portfolio Website</h3>
+        <p>This one-page website, built with semantic HTML5 as part of my Web Development lab.</p>
+      </article>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>My technical skills and current learning level</caption>
+        <thead>
+          <tr>
+            <th scope="col">Skill / Tool</th>
+            <th scope="col">Category</th>
+            <th scope="col">Learning Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML5</td>
+            <td>Web Development</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>CSS3</td>
+            <td>Web Development</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Web Development</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>Linux &amp; Shell Scripting</td>
+            <td>Tools</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>Git &amp; GitHub</td>
+            <td>Tools</td>
+            <td>Beginner</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>Have a question or want to work together? Send me a message.</p>
+
+      <form action="#" method="post">
+        <p>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </p>
+
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+        </p>
+
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your message here" required></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Send Message</button>
+          <button type="reset">Clear Form</button>
+        </p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      <a href="https://github.com/kushagra-12-sharma" target="_blank" rel="noopener noreferrer">GitHub</a> |
+      <a href="https://www.linkedin.com/in/kushagra-sharma-83488a42a" target="_blank" rel="noopener noreferrer">LinkedIn</a> |
+      <a href="#main-content">Back to top</a>
+    </p>
+    <p>&copy; 2026 Kushagra Sharma. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
